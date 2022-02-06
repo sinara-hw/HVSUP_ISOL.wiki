@@ -1,4 +1,4 @@
-This is EEM-form factor high voltage floating HV supply.
+This is an EEM form-factor high voltage floating HV supply dedicated to Gas Electron Multiplier detectors.
 Initial specification:
 
 - range +/- 100V/15mA up to +/-6kV 0.25mA depending on assembly variant.
@@ -6,6 +6,9 @@ Initial specification:
 - simple SPI interface + 4 GPIO over LVDS
 - interlock input, interlock output for external control/triggering, and forced sequencing
 - A/D and D/A based on [MAX1329](https://datasheets.maximintegrated.com/en/ds/MAX1329.pdf) codec
+- independent voltage and current limit setting
+- voltage and current readout
+- fast overcurrent protection with detector discharge (arc extinguishing) 
 - 3 SHV connectors for easy cascading
 
 
