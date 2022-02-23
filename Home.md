@@ -12,5 +12,6 @@ Initial specification:
 - fast overcurrent protection 
 - 3 SHV connectors for easy cascading
 
+![DIOT version](https://user-images.githubusercontent.com/4325054/155030979-6972ee60-f2fb-4a4c-b912-cd61b7f86088.png)
 
-![](https://user-images.githubusercontent.com/4325054/155011997-80138840-23d0-4cdd-b50a-950bd6b96b50.png)
+![EEM version](https://user-images.githubusercontent.com/4325054/155011997-80138840-23d0-4cdd-b50a-950bd6b96b50.png)
